@@ -1,63 +1,67 @@
-# 🏠 Ghar Jaldi Aa! – Home Run
+# Ghar Jaldi Aa! – Home Run
 
-A fun, fast endless-runner for mobile and desktop. Dodge Indian street traffic and reach home before Mummy-Papa lose their patience!
+A fast endless-runner for mobile and desktop with a steel HUD look. Dodge Indian street traffic and reach home before Mummy-Papa lose their patience.
 
 **▶ Play now:** https://aisolutionservices.github.io/Ghar-jaldi-aa/
 
 Built by [AI Solution Services](https://aisolutionservices.in). Available in **Hindi** and **English**.
 
 ## How to play
-Run 1000 m to reach home before the timer ends.
+Enter your player name (2–12 letters or numbers), pick **Easy** or **Hard**, and run 1000 m to reach home before the timer ends.
 
 | Obstacle / Item | What to do |
 |---|---|
-| 🛺 Rickshaw, 🐄 Cow | Change lane to dodge. A hit costs 1 life and 4 seconds |
-| ⚫ Pit | Jump over it |
-| ⚠ Wire | Slide under it |
-| 🪙 Coin | +10 score. Every 12 coins gives +1 life (if hearts are not full) |
-| 🔑 Key | 5-second speed boost; obstacles can't hurt you |
-| 🗺️ Map | Shortcut: 150 m closer to home |
+| Rickshaw, Cow | Change lane to dodge. A hit costs 1 life and 4 seconds |
+| Pit | Jump over it |
+| Wire | Slide under it |
+| Coin | +10 score. Every 12 coins gives +1 life (if hearts are not full) |
+| Key | 5-second speed boost; obstacles can't hurt you |
+| Map | Shortcut: 150 m closer to home |
+
+## Modes
+| Mode | Lives | Time to reach home |
+|---|---|---|
+| Easy | 5 | 80 s |
+| Hard | 3 | 62 s |
+
+Reach home and you earn a bonus of 100 points per life left plus 5 points per second left.
+
+## Leaderboard and time
+- Separate **Top 10** for Easy and Hard: player name, score, run time and date.
+- Ranking: higher score first; if the score is the same, the **faster run time** ranks higher.
+- ✔ marks a run that reached home.
+- The HUD shows the countdown timer and your running time (T+).
+- Scores are saved **only on your device (not online)**. Move them to another device with the copy-paste code (Leaderboard → Move scores to another device → Import).
 
 ## Controls
-- **Mouse (desktop):** drag/swipe on the game area, or click the on-screen ◀ ▲ ▼ ▶ buttons
-- **I** key (or the ℹ button) announces the current status
 - **Touch:** swipe ← → to change lane, ↑ to jump, ↓ to slide
-- **Keyboard:** Arrow keys or A / D / W / S (Space = jump), **P** or **Esc** = pause
-- **⏸ button** (top-left) pauses the game; the game also pauses automatically when you switch apps or tabs
+- **Keyboard:** Arrow keys or A / D / W / S (Space = jump), **P** or **Esc** = pause, **I** = announce status
+- **Mouse (desktop):** drag/swipe on the game area, or click the on-screen ◀ ▲ ▼ ▶ buttons
+- **⏸ button** (top-left) pauses; the game also pauses automatically when you switch apps or tabs
 
 ## Features
-- 3 difficulty levels (Easy, Normal, Hard) and 5 levels of rising traffic
-- Boy or girl runner, with a live preview of the real in-game character on the menu
+- Steel / gunmetal HUD with live score, countdown timer, running time, lives and a progress bar to home
+- Player name screen with validation, leaderboard with Easy and Hard tabs
+- Boy or girl armoured runner, with a live preview of the real in-game character on the menu
 - Hindi / English language switch
 - Mummy-Papa phone calls with voice, plus a heart-warming ending scene
-- Best score and a top-5 leaderboard saved **only on your device (not online)**
-- 🎓 Practice mode: a short guided run with no timer or life loss that names each obstacle as it appears, and ends with a practice summary (dodged, hits, coins, power-ups, time)
-- 👋 3-step quick intro on first launch (also reachable from Settings & Help)
-- Fair collisions on slow phones: obstacles can't be skipped between frames, and slow frames are split into smaller steps
-- Move your top scores to another device with a copy-paste code (Settings & Help → Import scores); the list shows date and difficulty
-- 🎮 On-screen controls toggle on the main menu and the pause screen
-- ⚙ Settings & Help screen: how to play, volume, on-screen controls, voice test
-- Five level themes with their own sky, ground, sun/moon, clouds and stars
-- Game-over summary: score, distance, coins, levels, time used, hits, obstacles dodged, power-ups and best score
+- Five level themes (dawn, day, sunset, dusk, night) with a lit city skyline
+- Practice mode: a short guided run with no timer or life loss that names each obstacle as it appears
+- 3-step quick intro on first launch (also in Settings & Help)
+- Fair collisions on slow phones: obstacles can't be skipped between frames
+- Game-over summary: score, rank, run time, distance, coins, levels, hits, obstacles dodged, power-ups and best score
 - Separate volume sliders for music, sound effects and voice
 
 ## Accessibility
 - Screen-reader announcements (status every few seconds, upcoming obstacles with lane, hits and level-ups) through a live region outside the canvas
-- Keyboard-focusable on-screen controls (◀ ▲ ▼ ▶), on by default on desktop, switchable in Settings & Help
-- Lane changes, jumps, coin counts and the **I** status key are announced; Settings & Help shows these instructions
-- Mouse drag-swipe works on the game area; dialogs have focus management and visible focus outlines
-- The page language (`lang`) switches with the Hindi/English toggle
+- Keyboard-focusable on-screen controls, on by default on desktop, switchable in the menu
+- Visible focus outlines, focus management in dialogs, `lang` switches with the Hindi/English toggle
 
 ## Voice compatibility
-Voice uses the browser's built-in speech engine. Settings & Help lists how many Hindi/English voices the device has, which female/male voice was picked, and has **Mummy** / **Papa** test buttons. Captions always show on screen if a voice is missing.
-
-Please test on: Chrome on Android, Samsung Internet, Safari on iPhone, Chrome and Edge on desktop. For each: open Settings & Help, press both test buttons in Hindi and in English, and note any missing or unclear voice.
-
-## Screenshots
-_Add screenshots here: menu, gameplay, game over, and the ending scene._
+Voice uses the browser's built-in speech engine. Settings & Help lists how many Hindi/English voices the device has and has **Mummy** / **Papa** test buttons. Captions always show on screen if a voice is missing.
 
 ## Run locally
-It is a single file with no dependencies. Open `index.html` in any modern browser.
+It is a single file with no dependencies. Open `index.html` in any modern browser. (The Orbitron and Rajdhani fonts load from Google Fonts when online; the game falls back to system fonts offline.)
 
 ## Notes
-Voice uses the browser's built-in speech engine, so voices differ by device.
+- Old scores saved by the previous version (no player names, included a Normal mode) are not shown in the new leaderboard. They are not deleted from the browser.
