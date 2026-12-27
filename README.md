@@ -18,6 +18,16 @@ Enter your player name (2–12 letters or numbers), pick **Easy** or **Hard**, a
 | Key | 5-second speed boost; obstacles can't hurt you |
 | Map | Shortcut: 150 m closer to home |
 
+## Thrills
+| Feature | What happens |
+|---|---|
+| Close call | Leave a rickshaw, cow, dog or bike lane at the last moment: +25, chained +50 (x2) and +75 (x3) |
+| Dog, Bike | After 150 m: a warning, then it changes lane about 1 second later |
+| Rain | 400 to 600 m (visual and sound only) |
+| Papa's scooter | From 500 m, 6 seconds: no hits, faster, coins in the road |
+| Power cut | 600 to 800 m: the city goes dark and you get a torch |
+| Final 200 m | Heartbeat, faster music, red edges and Papa's countdown |
+
 ## Modes
 | Mode | Lives | Time to reach home |
 |---|---|---|
@@ -32,6 +42,8 @@ Reach home and you earn a bonus of 100 points per life left plus 5 points per se
 - ✔ marks a run that reached home.
 - The HUD shows the countdown timer and your running time (T+).
 - Scores are saved **only on your device (not online)**. Move them to another device with the copy-paste code (Leaderboard → Move scores to another device → Import).
+
+Version note: the leaderboard starts fresh with these rules. Older scores stay in the browser but are not shown.
 
 ## Controls
 - **Touch:** swipe ← → to change lane, ↑ to jump, ↓ to slide
